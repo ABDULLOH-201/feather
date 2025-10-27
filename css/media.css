@@ -1,0 +1,181 @@
+@media (max-width:1680px) {
+    .footer__end img{
+        margin-left: 0px !important;
+        justify-content: center;
+    }
+}
+@media (max-width:1430px) {
+    .floyd__parent{
+        flex-direction: column;
+    }
+}
+@media (max-width:1420px) {
+    .container {
+        margin: 0 20px !important;
+    }
+    .stress__parent img{
+        margin-left: 0px !important;
+    }
+    .stress__parent button{
+        margin-left: 0px !important;
+        text-align: center !important;
+    }
+}
+@media (max-width:1305px) {
+    .rewiew__parent{
+        flex-wrap: wrap;
+    }
+    
+}
+@media (max-width:1200px) {
+    .curated__parent{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+@media (max-width:1170px) {
+    .ease h1{
+        width: 300px !important;
+        font-size: 40px !important;
+        text-align: center !important;
+        margin-left: 0 !important;
+    }
+}
+@media (max-width:1110px) {
+    .garage__parent{
+        flex-direction: column;
+    }
+    .office__parent{
+        flex-direction: column;
+    }
+    .assemble__parent{
+        flex-direction: column;
+    }
+}
+@media (max-width:1080px) {
+    .shop__parent{
+        flex-wrap: wrap;
+        gap: 30px;
+        
+        justify-content: center !important;
+        align-items: center !important;
+    }
+}
+@media (max-width:1060px) {
+    .enjoy__parent{
+        flex-direction: column;
+    }
+}
+@media (max-width:1000px) {
+    .floyd__img img{
+        width: 100% !important;
+        
+    }
+}
+@media (max-width:900px) {
+    .footer__parent{
+        flex-direction: column;
+    }
+    .footer__child{
+        text-align: center;
+    }
+}
+@media (max-width:980px) {
+    .market__parent{
+        flex-wrap: wrap;
+    }
+    .footer__child1{
+        text-align: center;
+    }
+   
+}
+@media (max-width:890px) {
+    .navbar__parent{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .navbar__block{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .navbar__content{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
+@media (max-width:670px) {
+    .curated__content img{
+        width: 100%;
+    }
+    .enjoy__block img{
+        width: 100%;
+    }
+    .garage__img img{
+        width: 100%;
+    }
+    .office__img img{
+        width: 100%;
+        gap: 30px;
+    }
+    .assemble__img img{
+        width: 100%;
+    }
+}
+@media (max-width:600px) {
+    .floyd__text{
+        width: 100% !important;
+    }
+    .floyd__text h1{
+        font-size: 30px !important;
+
+    }
+    .floyd__text button{
+        width: 220px !important;
+    }
+}
+@media (max-width:440px) {
+    .curated__block h1{
+        font-size: 40px !important;
+    }
+    .shop h1{
+        font-size: 40px !important;
+    }
+    .enjoy__text{
+        text-align: center;
+    }
+    .garage__text{
+        text-align: center;
+    }
+    .office__block{
+        text-align: center;
+    }
+    .assemble__block{
+        text-align: center;
+    }
+    .rewiew__child{
+        width: 310px !important;
+    }
+    .rewiew__child1{
+        width: 310px !important;
+    }
+    .rewiew__child2{
+        width: 310px !important;
+    }
+    .rewiew__child1 h3{
+        font-size: 13px !important;
+
+    }
+    .ease__images img{
+        margin-left: 30px !important;
+        margin-bottom: 10px;
+        flex-direction: column !important;
+    }
+    .stress__parent p{
+        margin-left: 10px;
+    }
+    .stress__parent button{
+        justify-content: center !important;
+        align-items: center !important;
+    }
+}
